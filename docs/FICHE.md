@@ -1,5 +1,5 @@
 # Le nom du jeu
-    Notre jeu aura pour nom "TAXI CAMER".
+    Notre jeu aura pour nom "TAXI-CAMER".
 ## Le but
     Le but du jeu est de transporter les passagers vers leurs destinations en negociant les prix afin de realiser le maximum de benefices.
 ##Les regles
@@ -12,4 +12,15 @@
     7. Le carburant du joueur ne dit pas finir lorsqu'il roule.
     8. Respecter l'ordre de descente des passagers.   
     9. Le joueur ne dois pas bruler les feux de signalisation.
-    10. Le joueur doit avoir un benefice a la fin de la partie. 
+    10. Le joueur doit avoir un benefice  precis a la fin de la partie.
+## La victoire 
+pour gagner,le joeur doit conserver un benifice defini au depart par le jeu  apres avoir effectuer son versement journalier aupres du proprietaire du taxi
+## La Defaite
+Le jouer perds si :
+-Le Taxi tombe en panne de carburant avant d'avoir terminer sa journee.
+-Le joueur perds aussi s'il n'arrive pas a reunir la somme necessaire pour faire le versement jouranlier au pres du proprietaire.
+-Le jouer perds s'il n'effectue aucun versement durant la journee.
+-Le jouer perds s'il est sans benifice a la fin de la journee.
+## La contrainte :<<Un point non depose se perds >>
+Comment mon jeu la respect :Si le jouer ne depose pas un passager attends a sa destination alors le passager descends sans payer
+et le passagers s'en vas.
