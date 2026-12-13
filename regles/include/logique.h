@@ -3,6 +3,7 @@
 
 #include<string>
 #include<vector>
+#include<iostream>
 
 //enum class EtatFeu {ROUGE, VERT};
 //enum class ModeJeu{SOLO, A_TROIS};
@@ -80,12 +81,41 @@ public:
     
     bool faireVersement();
     int getBenefice() const;
-    
     int getNombrePassager() const;
     void afficherPassagers() const;
     int getCarburant() const;
     int getArgent() const;
     
     };
-    
-    #endif
+ class Trajet {
+ private:
+     Position depart;
+     Position destination;
+     int tarif;
+     bool termine;
+
+ public:
+    Trajet(Position dep, Position dest, int prix);
+
+  void marquerTermine();
+   bool estTermine() const;
+
+  Position getDepart() const;
+  Position getDestination() const;
+  int getTarif() const;
+ };
+
+ class Partie {
+ private:
+     Taxi taxi;
+     int toursRestants;
+     bool enCours;
+
+ public:
+     Partie(int carburantInitial, int versementJournalier, int nbTours);
+
+     void avancerTour();
+     bool estEnCours() const;
+     Taxi& getTaxi();
+ };
+#endif
