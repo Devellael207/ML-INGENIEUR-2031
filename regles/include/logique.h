@@ -95,7 +95,7 @@ public:
      bool termine;
 
  public:
-    Trajet(Position dep, Position dest, int prix);
+    Trajet(Position depart, Position destination, int prix);
 
   void marquerTermine();
    bool estTermine() const;
