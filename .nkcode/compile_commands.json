@@ -1,5 +1,4 @@
 [
-  {"directory": "C:\\Users\\USER\\Documents\\ML-INGENIEUR-2031\\regles", "arguments": ["C:/Users/USER/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/x86_64-w64-mingw32-clang++.exe", "-std=c++17", "-IC:\\Users\\USER\\Documents\\ML-INGENIEUR-2031\\regles\\include", "-c", "C:/Users/USER/Documents/ML-INGENIEUR-2031/regles/src/regle.cpp"], "file": "C:/Users/USER/Documents/ML-INGENIEUR-2031/regles/src/regle.cpp"},
   {"directory": "C:\\Users\\USER\\Documents\\ML-INGENIEUR-2031\\tests", "arguments": ["C:/Users/USER/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/x86_64-w64-mingw32-clang++.exe", "-std=c++17", "-c", "C:/Users/USER/Documents/ML-INGENIEUR-2031/tests/src/main.cpp"], "file": "C:/Users/USER/Documents/ML-INGENIEUR-2031/tests/src/main.cpp"},
   {"directory": "C:\\Users\\USER\\Documents\\ML-INGENIEUR-2031\\tests", "arguments": ["C:/Users/USER/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/x86_64-w64-mingw32-clang++.exe", "-std=c++17", "-c", "C:/Users/USER/Documents/ML-INGENIEUR-2031/tests/src/test.cpp"], "file": "C:/Users/USER/Documents/ML-INGENIEUR-2031/tests/src/test.cpp"}
 ]
