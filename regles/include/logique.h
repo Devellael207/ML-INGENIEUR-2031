@@ -38,9 +38,11 @@ public:
 class Passager{
 private:
     
+    std::string nom;
     int destination;
     int prixPropose;
     int patience;
+    int tempsTrajet;
     bool depot;
     EtatPassager etat;
     
@@ -51,10 +53,13 @@ public:
     void attendre();
     bool veutPartir() const;
     int prixAPayer(int prixConvenu, bool tropLong) const;
+    int diminuerPatience();
+    int diminuerTempsTrajet();
     
     std::string getNom() const;
     int getDestination()const;
     int getPrixPropose()const;
+    int getTempsTrajet()const;
     bool estDepot()const;
     EtatPassager getEtat()const;
     void setEtat(EtatPassager nouvelEtat);
