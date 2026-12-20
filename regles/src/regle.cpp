@@ -188,4 +188,55 @@ int Taxi::getCarburant()const{
 
 int Taxi::getArgent()const{
     return argent;
+
+    Trajet::Trajet (Position dep , Position dest , int prix)
+        : depart(dep), destination(dest), tarif(prix), termine(false) {
+    }
+
+    void Trajet::marquerTermine() {
+        termine = true;
+    }
+
+    bool Trajet::estTermine() const {
+        return termine;
+    }
+
+    Position Trajet::getDepart() const {
+        return depart;
+    }
+
+    Position Trajet::getDestination() const {
+        return destination;
+    }
+
+    int Trajet::getTarif() const {
+        return tarif;
+    }
+
+Partie::Partie(int carburantInitial, int versementJournalier, int nbTours)
+    : taxi(carburantInitial, versementJournalier), toursRestants(nbTours), enCours(true) {
+}
+
+void Partie::avancerTour() {
+    if (!enCours) {
+        return;
+    }
+
+    if (toursRestants > 0) {
+        toursRestants -= 1;
+    }
+
+    if (toursRestants <= 0 || taxi.enPanne()) {
+        enCours = false;
+    }
+}
+
+bool Partie::estEnCours() const {
+    return enCours;
+}
+
+Taxi& Partie::getTaxi() {
+    return taxi;
+}
+
 }
